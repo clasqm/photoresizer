@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>PhotoResizerQt_Icon.png</file>
+        <file>PhotoResizerQt_Iconx48.png</file>
+        <file>foldericonx96.png</file>
+        <file>Uparrow_Iconx24.png</file>
+    </qresource>
+</RCC>
