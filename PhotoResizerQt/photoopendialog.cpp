@@ -32,6 +32,8 @@
 #include <QSettings>
 #include <QFileDialog>
 #include <QEventLoop>
+#include <QRegExp>
+#include <QTreeWidgetItem>
 #include <QDebug>
 
 

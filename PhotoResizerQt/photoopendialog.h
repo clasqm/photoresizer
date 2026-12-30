@@ -28,6 +28,8 @@
 #include <QDialog>
 #include <QSettings>
 #include <QAbstractItemView>
+#include <QStringList>
+#include <QCloseEvent>
 
 class QTreeWidgetItem;
 
@@ -40,7 +42,7 @@ class PhotoOpenDialog : public QDialog
     Q_OBJECT
 
 public:
-    explicit PhotoOpenDialog(QWidget *parent = 0);
+    explicit PhotoOpenDialog(QWidget *parent = Q_NULLPTR);
     ~PhotoOpenDialog();
 
     // remove resized image from the list.

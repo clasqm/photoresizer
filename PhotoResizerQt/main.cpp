@@ -22,7 +22,7 @@
  *=END GPL
  */
 
-#include <QtGui/QApplication>
+#include <QApplication>
 #include "mainwindow.h"
 #include <QDebug>
 

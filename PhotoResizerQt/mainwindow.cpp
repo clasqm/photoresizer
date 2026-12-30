@@ -32,33 +32,15 @@
 #include <QMessageBox>
 #include <QApplication>
 #include <QImageReader>
+#include <QGraphicsScene>
+#include <QGraphicsView>
+#include <QEventLoop>
+#include <QResizeEvent>
+#include <QDir>
+#include <QFile>
+#include <QFileInfo>
+#include <QRegExp>
 #include <QDebug>
-
-
-// these are missing from the library, or I don't know
-// which library to include.
-
-template <class T> const T& max ( const T& a, const T& b ) {
-  return (b<a)?a:b;     // or: return comp(b,a)?a:b; for the comp version
-}
-template <class T> const T& min ( const T& a, const T& b ) {
-  return (b>a)?a:b;     // or: return comp(b,a)?a:b; for the comp version
-}
-
-#if 0 // C version
-int max( int one, int two )
-{
-    if ( one > two )    return one;
-    else                return two;
-
-}
-
-int min( int one, int two )
-{
-    if ( one < two )    return one;
-    else                return two;
-}
-#endif // C version
 
 MainWindow::MainWindow(QWidget *parent) :
     QMainWindow(parent),
@@ -324,7 +306,7 @@ void MainWindow::on_btnResizePhoto_clicked()
         int nSize = ui->cbSize->currentText().toInt();
 
         // do not increase the size of any image.
-        int nLongSide = max( m_onePixmap.height(), m_onePixmap.width() );
+        int nLongSide = qMax( m_onePixmap.height(), m_onePixmap.width() );
         if ( nLongSide < nSize )
         {
             setStatus(tr("Image is %1, which is smaller than the size requested. Not resized.").arg(nLongSide));
@@ -332,8 +314,8 @@ void MainWindow::on_btnResizePhoto_clicked()
         }
 
         // make the resized pixmap. Keep Aspect and use best resize method.
-        int newH = min( nSize, m_onePixmap.height() );
-        int newW = min( nSize, m_onePixmap.width() );
+        int newH = qMin( nSize, m_onePixmap.height() );
+        int newW = qMin( nSize, m_onePixmap.width() );
         QPixmap newPix = m_onePixmap.scaled ( newW, newH, Qt::KeepAspectRatio, Qt::SmoothTransformation );
 
         // there might be some error.
@@ -514,7 +496,7 @@ bool MainWindow::resizeOnePhoto( QString path, int nSize )
          return false;
      }
     // do not increase the size of any image.
-    int nLongSide = max( m_listPixmap.height(), m_listPixmap.width() );
+    int nLongSide = qMax( m_listPixmap.height(), m_listPixmap.width() );
     if ( nLongSide < nSize )
     {
         setStatus(tr("Image is %1, which is smaller than the size requested. Not resized.").arg(nLongSide));
@@ -522,8 +504,8 @@ bool MainWindow::resizeOnePhoto( QString path, int nSize )
     }
 
     // make the resized pixmap. Keep Aspect and use best resize method.
-    int newH = min( nSize, m_listPixmap.height() );
-    int newW = min( nSize, m_listPixmap.width() );
+    int newH = qMin( nSize, m_listPixmap.height() );
+    int newW = qMin( nSize, m_listPixmap.width() );
     QPixmap newPix = m_listPixmap.scaled ( newW, newH, Qt::KeepAspectRatio, Qt::SmoothTransformation );
 
     // there might be some error.
