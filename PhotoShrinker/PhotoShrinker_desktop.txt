@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=PhotoShrinker
+Comment=Simple Photo Shrinker Program
+TryExec=PhotoShrinker
+Exec=PhotoShrinker
+Icon=PhotoShrinker
+Categories=Graphics;Photography;
+

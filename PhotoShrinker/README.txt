@@ -1,4 +1,4 @@
-    PhotoResizerQt Program
+    PhotoShrinker Program
 
 
     Copyright (C) 2010, Darrell Duffy
@@ -22,7 +22,7 @@ See the file gpl.txt for the complete text of the license.
 For updates or the source code for this program look here:
 https://sourceforge.net/projects/photoresizerqt/
 
-PhotoResizerQt is a simple program to resize one or several photos.
+PhotoShrinker is a simple program to resize one or several photos.
 To resize a single photo, the program leads you through a set of steps
 to open a photo, preview it, select a size from a list of typical sizes,
 and then resize the photo. When a photo is resized a suffix is added

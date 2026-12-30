@@ -1,7 +1,7 @@
 /*
  *=BEGIN GPL
  *
- * This file is part of the PhotoResizerQt program.
+ * This file is part of the PhotoShrinker program.
  *
  * Copyright(c) 2010 Darrell Duffy
  * http://www.windyweather.net/wp
@@ -22,28 +22,22 @@
  *=END GPL
  */
 
-#ifndef ABOUTDIALOG_H
-#define ABOUTDIALOG_H
+#include "aboutdialog.h"
+#include "ui_aboutdialog.h"
 
-#include <QDialog>
-
-namespace Ui {
-    class AboutDialog;
+AboutDialog::AboutDialog(QWidget *parent) :
+    QDialog(parent),
+    ui(new Ui::AboutDialog)
+{
+    ui->setupUi(this);
 }
 
-class AboutDialog : public QDialog
+AboutDialog::~AboutDialog()
 {
-    Q_OBJECT
+    delete ui;
+}
 
-public:
-    explicit AboutDialog(QWidget *parent = Q_NULLPTR);
-    ~AboutDialog();
-
-private:
-    Ui::AboutDialog *ui;
-
-private slots:
-    void on_btClose_clicked();
-};
-
-#endif // ABOUTDIALOG_H
+void AboutDialog::on_btClose_clicked()
+{
+    accept();
+}

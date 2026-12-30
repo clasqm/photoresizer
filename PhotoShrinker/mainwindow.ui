@@ -16,7 +16,7 @@
    </font>
   </property>
   <property name="windowTitle">
-   <string>PhotoResizerQt</string>
+   <string>PhotoShrinker</string>
   </property>
   <widget class="QWidget" name="centralWidget">
    <layout class="QVBoxLayout" name="verticalLayout">
@@ -483,7 +483,7 @@
      <height>25</height>
     </rect>
    </property>
-   <widget class="QMenu" name="menuPhotoResizerQt">
+   <widget class="QMenu" name="menuPhotoShrinker">
     <property name="title">
      <string>File</string>
     </property>
@@ -497,7 +497,7 @@
     </property>
     <addaction name="actionAbout"/>
    </widget>
-   <addaction name="menuPhotoResizerQt"/>
+   <addaction name="menuPhotoShrinker"/>
    <addaction name="menuHelp"/>
   </widget>
   <widget class="QStatusBar" name="statusBar">

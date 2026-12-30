@@ -1,7 +1,7 @@
 /*
  *=BEGIN GPL
  *
- * This file is part of the PhotoResizerQt program.
+ * This file is part of the PhotoShrinker program.
  *
  * Copyright(c) 2010 Darrell Duffy
  * http://www.windyweather.net/wp

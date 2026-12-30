@@ -11,7 +11,7 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>About PhotoResizerQt</string>
+   <string>About PhotoShrinker</string>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
    <item>
@@ -23,7 +23,7 @@
        </property>
        <property name="icon">
         <iconset resource="resources.qrc">
-         <normaloff>:/images/PhotoResizerQt_Iconx48.png</normaloff>:/images/PhotoResizerQt_Iconx48.png</iconset>
+         <normaloff>:/images/PhotoShrinker_Iconx48.png</normaloff>:/images/PhotoShrinker_Iconx48.png</iconset>
        </property>
        <property name="iconSize">
         <size>
@@ -41,7 +41,7 @@
         </font>
        </property>
        <property name="text">
-        <string>PhotoResizerQt</string>
+        <string>PhotoShrinker</string>
        </property>
       </widget>
      </item>
@@ -83,11 +83,11 @@
       <bool>true</bool>
      </property>
      <property name="plainText">
-      <string>PhotoResizerQt is a simple photo resizer program that can resize a single photo or a batch of photos.
+      <string>PhotoShrinker is a simple photo resizer program that can resize a single photo or a batch of photos.
 
 It automatically renames the resized photos with a suffix, like x800, that indicates the size so that the photos are easily found to attach to email messages. The buttons are numbered to lead the novice through the steps to resize the photos.
 
-PhotoResizerQt is written using the Qt Creator and Qt Framework.
+PhotoShrinker is written using the Qt Creator and Qt Framework.
 
 For updates: https://sourceforge.net/projects/photoresizerqt/</string>
      </property>

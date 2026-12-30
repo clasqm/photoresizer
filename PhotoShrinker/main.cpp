@@ -1,7 +1,7 @@
 /*
  *=BEGIN GPL
  *
- * This file is part of the PhotoResizerQt program.
+ * This file is part of the PhotoShrinker program.
  *
  * Copyright(c) 2010 Darrell Duffy
  * http://www.windyweather.net/wp
@@ -22,22 +22,23 @@
  *=END GPL
  */
 
-#include "aboutdialog.h"
-#include "ui_aboutdialog.h"
+#include <QApplication>
+#include "mainwindow.h"
+#include <QDebug>
 
-AboutDialog::AboutDialog(QWidget *parent) :
-    QDialog(parent),
-    ui(new Ui::AboutDialog)
-{
-    ui->setupUi(this);
-}
+#if 0
+#include <QtPlugin>
 
-AboutDialog::~AboutDialog()
-{
-    delete ui;
-}
+Q_IMPORT_PLUGIN(qjpeg)
+Q_IMPORT_PLUGIN(qgif)
+#endif
 
-void AboutDialog::on_btClose_clicked()
+int main(int argc, char *argv[])
 {
-    accept();
+    QApplication a(argc, argv);
+    MainWindow w;
+
+    w.show();
+
+    return a.exec();
 }
